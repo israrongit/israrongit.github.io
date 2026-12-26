@@ -271,6 +271,20 @@ footer .container{display:flex;flex-wrap:wrap;justify-content:space-between;gap:
     <p class="eyebrow">04. research</p>
     <h2>Projects &amp; research</h2>
     <div class="grid2">
+      <div class="card project" style="grid-column:1/-1">
+        <span class="tag">// Personal project · 2026 · open source</span>
+        <h3>Weed Detector: a web app that finds weeds in crop photos</h3>
+        <p class="org">Python · Flask · machine learning, built from scratch</p>
+        <ul><li>Finds each plant in a top-down field photo (Excess Green index, Otsu thresholding, morphology) and classifies it as crop or weed with a random forest trained on 8 shape and colour features.</li>
+        <li>Wheat mode: where leaves overlap and plants can't be separated, the photo is judged in 100-pixel squares, using a "wide-leaf" measure that tells broad-leaf weeds apart from thin wheat leaves.</li>
+        <li>Users label photos in the browser and retrain the model themselves. Every model is versioned and tested fairly by holding out whole photos, and compared with a simple baseline.</li>
+        <li>Password login, activity logging, backups and 74 automated tests.</li></ul>
+        <div class="chips" style="margin-top:16px"><span class="chip">Python</span><span class="chip">Flask</span><span class="chip">scikit-learn</span><span class="chip">scikit-image</span><span class="chip">NumPy</span><span class="chip">JavaScript</span><span class="chip">pytest</span></div>
+        <div class="cta" style="margin-top:20px">
+          <a class="btn" href="https://github.com/israrongit/weed--app" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0C17.3 4.7 18.3 5 18.3 5c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.9 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .5Z"/></svg>View the code on GitHub</a>
+        </div>
+      </div>
       <div class="card project">
         <span class="tag">// Final Year Project · 2024</span>
         <h3>Weed Identification through Image Processing</h3>
